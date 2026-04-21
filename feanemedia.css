@@ -1,0 +1,212 @@
+@media screen and (max-width:992px) {
+    .toggle{
+        display: block;
+        margin-right: 20px;
+    }
+
+    .main1{
+        margin-bottom: 100px;
+        margin-left: 50px;
+       
+    }
+
+    .menu1 a{
+        display: none;
+    }
+    .right i{
+        display: none;
+    }
+    .btn1{
+        display: none;
+    }
+    .parent{
+        width: 80%;
+       margin-left: 50px;
+    }
+
+    .section2{
+        gap: 20px;
+    }
+
+    .box1{
+        flex-direction: column;
+        height: auto;
+        
+    }
+
+    .box2{
+        flex-direction: column;
+        height: auto;
+    }
+
+    .sbox1, .sbox2, .text2{
+        width: 100%;
+        text-align: center;
+
+    }
+    .sbox1 img{
+        width: 100%;
+       
+    }
+
+    .container3{
+        width: 100%;
+    }
+
+    .para3{
+        font-size: larger;
+    }
+
+    .section4 img{
+        width: 50%;
+        height: auto;
+        margin-left: -80px;
+       
+    }
+    .text3{
+        width: 100%;
+        height: auto;
+        margin-left: -50px;
+    }
+
+    .head2{
+        margin-top: -10px;
+    }
+    .text3 p{
+        font-size: 15px;
+        flex-wrap: wrap;
+    }
+    .container4{
+        width: 90%;
+        
+    }
+}
+        /* SECOND MEDIA SCREEN */
+
+
+ @media screen and (max-width:769px) {
+    
+    .main1{
+        margin-bottom: 110px;
+        margin-left: -50px;
+        width: 100%;
+    }
+    .text1{
+        width: 100%;
+    }
+    .text1 p{
+        font-size: 12px;
+    }
+    .btn2{
+        margin-top: 20px;
+    }
+
+    .menu1 a{
+        display: none;
+    }
+    .right i{
+        display: none;
+    }
+    .btn1{
+        display: none;
+    }
+    .container2{
+        width: 100%;
+       
+    }
+    .parent{
+         
+       width: 100%;
+       
+    
+ }
+
+ .child1, .child2, .child3 {
+    width: 35%;
+    flex-direction: column;
+    margin-left:70px ;
+ }
+
+ .child4, .child5, .child6 {
+    width: 35%;
+    flex-direction: column;
+    margin-left:70px ;
+ }
+ .child7, .child8, .child9 {
+    width: 35%;
+    flex-direction: column;
+    margin-left:70px ;
+ }
+    
+
+    .section2{
+        gap: 30px;
+        width: 80%;
+        margin-left: -60px;
+    }
+
+    .box1{
+        flex-direction: column;
+        height: auto;
+        
+    }
+
+    .box2{
+        flex-direction: column;
+        height: auto;
+    }
+
+    .sbox1, .sbox2, .text2{
+        width: 100%;
+        text-align: center;
+
+    }
+    .sbox1 img{
+        width: 100%;
+       
+    }
+
+    .container3{
+        width: 100%;
+    }
+
+    .para3{
+        font-size: larger;
+    }
+
+    .section4 img{
+        width: 70%;
+        height: auto;
+        margin-left: -100px;
+       
+    }
+    .text3{
+        width: 100%;
+        height: auto;
+        margin-left: -50px;
+    }
+
+    .head2{
+        margin-top: -10px;
+    }
+    .text3 p{
+        font-size: 15px;
+        flex-wrap: wrap;
+    }
+    .container4{
+        width: 90%;
+        flex-wrap: wrap;
+        
+    }
+    .formbox{
+        width: 60%;
+    }
+    .map{
+     
+      width: 700px;
+     margin-left: -230px;
+      height: auto;
+      margin-top: -100px;
+    }
+}
+    
